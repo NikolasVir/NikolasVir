@@ -14,6 +14,10 @@ A self-hosted note-taking app with real-time collaborative editing (Yjs CRDTs ov
 
 A local retrieval-augmented generation proof of concept for PDF ingestion, semantic search, and document question answering using .NET, Angular, Ollama, and Docker.
 
+### [Nikman's Inventory Tweaks](https://github.com/NikolasVir/nikmans-inventory-tweaks)
+
+A client/server Minecraft `26.3` (Fabric) inventory QoL mod written in Java 25, featuring custom network sync, recursive container search/insertion, Mixins, and an automated Client GameTest E2E suite.
+
 ## Core technologies
 
 - C# and .NET
